@@ -1,0 +1,95 @@
+<mxfile host="app.diagrams.net">
+  <diagram name="Página-1" id="z-Y0uRmNIIbGx9MDm9gU">
+    <mxGraphModel dx="1269" dy="596" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="4njau28zNHUlHtae7I6N-1" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;" value="&lt;b&gt;&lt;font style=&quot;font-size: 14px;&quot;&gt;Serviço de Sala de espera&lt;br&gt;&lt;/font&gt;&lt;/b&gt;gerencia sorteio e token" vertex="1">
+          <mxGeometry height="80" width="160" x="80" y="90" as="geometry" />
+        </mxCell>
+        <mxCell id="4njau28zNHUlHtae7I6N-2" parent="1" style="strokeWidth=2;html=1;shape=mxgraph.flowchart.database;whiteSpace=wrap;" value="&lt;div&gt;&lt;br&gt;&lt;/div&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;&lt;font style=&quot;font-size: 14px;&quot;&gt;&lt;b&gt;Redis&lt;/b&gt;&lt;/font&gt;&lt;br&gt;Armazena posições na fila&lt;div&gt;e tokens de acesso&lt;/div&gt;" vertex="1">
+          <mxGeometry height="100" width="160" x="80" y="230" as="geometry" />
+        </mxCell>
+        <mxCell id="4njau28zNHUlHtae7I6N-4" edge="1" parent="1" style="endArrow=classic;html=1;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="240" y="130" as="sourcePoint" />
+            <mxPoint x="370" y="130" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="4njau28zNHUlHtae7I6N-7" connectable="0" parent="4njau28zNHUlHtae7I6N-4" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="Libera tokens em lote" vertex="1">
+          <mxGeometry relative="1" x="-0.2277" y="4" as="geometry">
+            <mxPoint x="9" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="4njau28zNHUlHtae7I6N-9" edge="1" parent="1" source="4njau28zNHUlHtae7I6N-1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=0;entryDx=0;entryDy=0;entryPerimeter=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="4njau28zNHUlHtae7I6N-2">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="4njau28zNHUlHtae7I6N-10" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;" value="&lt;span style=&quot;font-size: 14px;&quot;&gt;&lt;b&gt;Serviço de Pedidos&lt;/b&gt;&lt;/span&gt;&lt;div&gt;reserva e checkout&lt;/div&gt;" vertex="1">
+          <mxGeometry height="80" width="160" x="370" y="80" as="geometry" />
+        </mxCell>
+        <mxCell id="4njau28zNHUlHtae7I6N-17" edge="1" parent="1" source="4njau28zNHUlHtae7I6N-12" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="4njau28zNHUlHtae7I6N-16">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="4njau28zNHUlHtae7I6N-12" parent="1" style="strokeWidth=2;html=1;shape=mxgraph.flowchart.database;whiteSpace=wrap;" value="&lt;div&gt;&lt;br&gt;&lt;/div&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;&lt;font style=&quot;font-size: 14px;&quot;&gt;&lt;b&gt;Postgres para pedido&lt;/b&gt;&lt;/font&gt;&lt;br&gt;Armazena posições na fila&lt;div&gt;e tokens de acesso&lt;/div&gt;" vertex="1">
+          <mxGeometry height="100" width="160" x="370" y="250" as="geometry" />
+        </mxCell>
+        <mxCell id="4njau28zNHUlHtae7I6N-13" edge="1" parent="1" source="4njau28zNHUlHtae7I6N-10" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;entryPerimeter=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="4njau28zNHUlHtae7I6N-12">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="4njau28zNHUlHtae7I6N-14" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;" value="&lt;span style=&quot;font-size: 14px;&quot;&gt;&lt;b&gt;Cron de expiração&lt;/b&gt;&lt;/span&gt;&lt;div&gt;devolve item ao estoque&lt;/div&gt;" vertex="1">
+          <mxGeometry height="80" width="160" x="370" y="450" as="geometry" />
+        </mxCell>
+        <mxCell id="4njau28zNHUlHtae7I6N-15" edge="1" parent="1" source="4njau28zNHUlHtae7I6N-14" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=1;entryDx=0;entryDy=0;entryPerimeter=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="4njau28zNHUlHtae7I6N-12">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="4njau28zNHUlHtae7I6N-19" edge="1" parent="1" source="4njau28zNHUlHtae7I6N-16" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0.016;entryY=0.475;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="4njau28zNHUlHtae7I6N-18">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="4njau28zNHUlHtae7I6N-16" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;" value="&lt;span style=&quot;font-size: 14px;&quot;&gt;&lt;b&gt;Cron de expiração&lt;/b&gt;&lt;/span&gt;&lt;div&gt;devolve item ao estoque&lt;/div&gt;" vertex="1">
+          <mxGeometry height="80" width="160" x="600" y="260" as="geometry" />
+        </mxCell>
+        <mxCell id="4njau28zNHUlHtae7I6N-18" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;" value="&lt;div&gt;&lt;span style=&quot;font-size: 14px;&quot;&gt;&lt;b&gt;RabbitMQ&lt;/b&gt;&lt;/span&gt;&lt;/div&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="460" width="160" x="810" y="80" as="geometry" />
+        </mxCell>
+        <mxCell id="4njau28zNHUlHtae7I6N-20" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;" value="&lt;div&gt;&lt;span style=&quot;font-size: 14px;&quot;&gt;&lt;b&gt;Serviço de pagamentos&lt;/b&gt;&lt;/span&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="80" width="160" x="1081" y="90" as="geometry" />
+        </mxCell>
+        <mxCell id="4njau28zNHUlHtae7I6N-21" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;" value="&lt;div&gt;&lt;span style=&quot;font-size: 14px;&quot;&gt;&lt;b&gt;Serviço de ingressos&lt;/b&gt;&lt;/span&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="80" width="160" x="1081" y="270" as="geometry" />
+        </mxCell>
+        <mxCell id="4njau28zNHUlHtae7I6N-22" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;" value="&lt;div&gt;&lt;span style=&quot;font-size: 14px;&quot;&gt;&lt;b&gt;Serviço de notificações&lt;/b&gt;&lt;/span&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="80" width="160" x="1081" y="450" as="geometry" />
+        </mxCell>
+        <mxCell id="4njau28zNHUlHtae7I6N-23" edge="1" parent="1" style="endArrow=classic;startArrow=classic;html=1;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="970" y="140" as="sourcePoint" />
+            <mxPoint x="1080" y="140" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="4njau28zNHUlHtae7I6N-24" edge="1" parent="1" style="endArrow=classic;startArrow=classic;html=1;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="971" y="310" as="sourcePoint" />
+            <mxPoint x="1081" y="310" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="4njau28zNHUlHtae7I6N-25" edge="1" parent="1" style="endArrow=classic;startArrow=classic;html=1;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="970" y="490" as="sourcePoint" />
+            <mxPoint x="1080" y="490" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="4njau28zNHUlHtae7I6N-26" edge="1" parent="1" style="endArrow=classic;html=1;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="810" y="130" as="sourcePoint" />
+            <mxPoint x="590" y="130" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="4njau28zNHUlHtae7I6N-27" connectable="0" parent="4njau28zNHUlHtae7I6N-26" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="&lt;font style=&quot;font-size: 14px;&quot;&gt;&lt;font style=&quot;&quot;&gt;Atualiza informação&amp;nbsp;&lt;/font&gt;&lt;/font&gt;&lt;div&gt;&lt;font style=&quot;font-size: 14px;&quot;&gt;&lt;font style=&quot;&quot;&gt;de&amp;nbsp;&lt;/font&gt;&lt;span style=&quot;background-color: transparent; color: light-dark(#000000, var(--ge-light-color, #ffffff));&quot;&gt;pagamentos do pedido&lt;/span&gt;&lt;/font&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry relative="1" x="-0.1418" y="4" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
